@@ -21,7 +21,7 @@ var esc=function(s){
 };
 var ALL=[];
 var META=window.MMETA||{total:0,subs:0,chunks:0};
-var MVER='v10';   /* 数据片版本：更新题目后改这里，强制绕过旧缓存 */
+var MVER='v11';   /* 数据片版本：更新题目后改这里，强制绕过旧缓存 */
 var ML=window.MLESSON||{lessonNames:{},unitNames:{},lessons:{},points:{},units:{},l2u:{}};
 var MG=window.MAGG||{};
 var LS='sz9d_mat', LSS='sz9d_mat_sess', LSR='sz9d_mat_res';
